@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(to left, rgb(243, 209, 209), rgb(181, 140, 140));
+}
+.logos {
+  font-size: 2rem;
+  padding: 1rem 0 1rem 1.8rem;
+  align-self: center;
+  color: #333;
+}
+.nav-links {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  list-style: none;
+}
+/* .nav-link {
+  list-style: none;
+} */
+/* .nav-link:link,
+.nav-link:active {
+  text-decoration: none;
+  color: #fff;
+} */
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 3.2rem;
+}
+.nav-link:link,
+.nav-link:visited {
+  display: inline-block;
+  text-decoration: none;
+  color: #555;
+  font-size: 1.8rem;
+  font-weight: 700;
+  transition: all 0.3s;
+}
+.nav-link:hover,
+.nav-link:active {
+  color: #cf711f;
+}
+.nav-cta:link,
+.nav-cta:visited {
+  padding: 1.2rem 2.4rem;
+  margin-top: 0.5rem;
+  border-radius: 9px;
+  color: #fff;
+  background-color: #e67e22;
+}
+.nav-cta:hover,
+.nav-cta:active {
+  background-color: #cf711f;
+}
+
+.main-section {
+  padding: 9.6rem 4.6rem 0 4.6rem;
+}
+.boxs:last-child {
+  height: 110%;
+}
+.container {
+  display: grid;
+  /* grid-template-columns: repeat(4, 1fr); */
+  grid-template-columns: 1.5fr 1.5fr 1.5fr 1fr;
+  gap: 3rem;
+}
+.boxs {
+  box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.4s;
+}
+.boxs:hover {
+  transform: translateY(-1.2rem);
+  box-shadow: 0 3.2rem 6.4rem rgba(0, 0, 0, 0.06);
+}
+.box {
+  padding: 1rem;
+}
+.img {
+  width: 100%;
+  margin-bottom: 1rem;
+  height: 40vh;
+}
+h2 {
+  color: #333;
+  font-size: 1.5rem;
+  margin-bottom: 0.9rem;
+}
+p {
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+.p {
+  color: #777;
+}
+.read {
+  color: #e67e22;
+  font-weight: bold;
+}
+.dott {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+.last {
+  border-bottom: 2px solid #e67e22;
+  margin-bottom: 2rem;
+}
+.dis {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #777;
+  margin-left: 1rem;
+}
+
+.num {
+  background-color: #cf711f;
+  color: #fff;
+  border-radius: 1.2rem;
+  padding: 0.3rem;
+}
+
+.btn {
+  background-color: #eee;
+  padding: 0.5rem;
+  border-radius: 10px;
+  font-weight: 700;
+  /* display: inline-block; */
+}
+.btns {
+  /* display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem; */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.grid-2-col {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
